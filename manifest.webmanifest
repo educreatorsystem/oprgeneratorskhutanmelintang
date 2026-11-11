@@ -1,0 +1,20 @@
+{
+  "name": "SMART OPR GENERATOR — SEKOLAH KEBANGSAAN HUTAN MELINTANG",
+  "short_name": "OPR SK Hutan Melintang",
+  "description": "Sistem Jana OPR 5 Templat dan Kalendar Program SK Hutan Melintang",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0a3651",
+  "lang": "ms",
+  "icons": [
+    {
+      "src": "https://iili.io/npR3Wgf.md.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
