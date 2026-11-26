@@ -4,8 +4,8 @@
  * Fungsi: read, create, update, delete dan upload gambar ke Google Drive.
  */
 
-const DEFAULT_SHEET_ID = '11H4LW279e6aQYKJTK27YoIjaOiBN_XMy9fQEIKO4sUc';
-const DEFAULT_FOLDER_ID = '1PKvg27wQmITsSsVdjwheZ-VrKgfgdQ12';
+const DEFAULT_SHEET_ID = '1xd2xLR0ZYYuavNNCacW_Ksy4BP1ZixZYEmtgKxV0fxc';
+const DEFAULT_FOLDER_ID = '1DfwYzMjIimx6tyiSnZjidOt7LdhE-Jq9';
 
 function doGet(e) {
   try {

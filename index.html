@@ -858,9 +858,9 @@
 
     <script>
         // CONFIGURATION & CONSTANTS
-        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzAm4EMllM0FlgvIfTwAxNYPZDJCE8JOn7PekIP8PY2tbJAVvt6_F00MVD1-lmyMKtQOQ/exec";
-        const SHEET_ID = "11H4LW279e6aQYKJTK27YoIjaOiBN_XMy9fQEIKO4sUc";
-        const DRIVE_FOLDER_ID = "1PKvg27wQmITsSsVdjwheZ-VrKgfgdQ12";
+        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxVlXxxdUD5VyKSFGsqwlbrAPiSdRgy91Zyr0YWpwNjF3zThL6jaApLR9jHwy6mc6Ov/exec";
+        const SHEET_ID = "1xd2xLR0ZYYuavNNCacW_Ksy4BP1ZixZYEmtgKxV0fxc";
+        const DRIVE_FOLDER_ID = "1DfwYzMjIimx6tyiSnZjidOt7LdhE-Jq9";
 
         // APP STATE
         let reportsData = [];
@@ -2101,7 +2101,7 @@
         // LOCAL STORAGE HELPERS
         function saveLocalReports() {
             try {
-                localStorage.setItem('opr_sk_hutan_melintang_data', JSON.stringify(reportsData));
+                localStorage.setItem('opr_sk_hutan_melintang_20261127_data', JSON.stringify(reportsData));
             } catch (e) {
                 console.warn("Local storage write error:", e);
             }
@@ -2109,7 +2109,7 @@
 
         function loadLocalReports() {
             try {
-                const stored = localStorage.getItem('opr_sk_hutan_melintang_data');
+                const stored = localStorage.getItem('opr_sk_hutan_melintang_20261127_data');
                 if (stored) {
                     reportsData = JSON.parse(stored);
                 } else {
@@ -2231,7 +2231,7 @@
 /* Integration: 4 designs from SMART_OPR_4_Templat(1).html. Existing storage, editing and Google Sheets logic untouched. */
 const OPR_ADDED_TEMPLATE_NAMES={asal:'Templat Asal',blue:'Corporate Blue',gold:'Emerald Gold',minimal:'Modern Minimalist',sport:'Sporty Dynamic'};
 let selectedOprTemplate='asal';
-try {const saved=localStorage.getItem('opr_sk_hutan_melintang_template');if(OPR_ADDED_TEMPLATE_NAMES[saved])selectedOprTemplate=saved;}catch(e){}
+try {const saved=localStorage.getItem('opr_sk_hutan_melintang_20261127_template');if(OPR_ADDED_TEMPLATE_NAMES[saved])selectedOprTemplate=saved;}catch(e){}
 function oprSetText(id,v){const e=document.getElementById(id);if(e)e.textContent=(v===undefined||v===null||v==='')?'-':String(v);}
 function oprNumbered(v){return String(v||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean).map((s,i)=>`${i+1}. ${s.replace(/^\d+[.)]\s*/, '')}`).join('\n');}
 function oprUpdateFit(){
@@ -2292,7 +2292,7 @@ function oprRenderChosenTemplate(){
 function chooseOprTemplate(name){
  if(!OPR_ADDED_TEMPLATE_NAMES[name])return;
  selectedOprTemplate=name;
- try{localStorage.setItem('opr_sk_hutan_melintang_template',name)}catch(e){}
+ try{localStorage.setItem('opr_sk_hutan_melintang_20261127_template',name)}catch(e){}
  oprRenderChosenTemplate();
 }
 window.chooseOprTemplate=chooseOprTemplate;

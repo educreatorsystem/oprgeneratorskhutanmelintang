@@ -2,9 +2,9 @@
 
 Fail ZIP ini boleh diekstrak dan **semua kandungan folder** dimuat naik terus ke akar repositori GitHub Pages.
 
-- Sheet ID: `11H4LW279e6aQYKJTK27YoIjaOiBN_XMy9fQEIKO4sUc`
-- Apps Script: `https://script.google.com/macros/s/AKfycbzAm4EMllM0FlgvIfTwAxNYPZDJCE8JOn7PekIP8PY2tbJAVvt6_F00MVD1-lmyMKtQOQ/exec`
-- Folder Drive: `1PKvg27wQmITsSsVdjwheZ-VrKgfgdQ12`
+- Sheet ID: `1xd2xLR0ZYYuavNNCacW_Ksy4BP1ZixZYEmtgKxV0fxc`
+- Apps Script: `https://script.google.com/macros/s/AKfycbxVlXxxdUD5VyKSFGsqwlbrAPiSdRgy91Zyr0YWpwNjF3zThL6jaApLR9jHwy6mc6Ov/exec`
+- Folder Drive: `1DfwYzMjIimx6tyiSnZjidOt7LdhE-Jq9`
 - Logo/PWA: `https://iili.io/npR3Wgf.md.png`
 
 ## Pemasangan
@@ -14,7 +14,7 @@ Fail ZIP ini boleh diekstrak dan **semua kandungan folder** dimuat naik terus ke
 3. Semak kebenaran Google Sheet dan folder Google Drive untuk akaun yang menjalankan Apps Script.
 4. Semak paparan sekolah dan cuba simpan satu rekod ujian sebelum menggunakan sistem sebenar.
 
-**Perhatian:** Logo dan ikon PWA ialah URL JPG luar kerana fail imej asal tidak tersedia secara lokal. Sesetengah peranti mungkin memerlukan ikon PNG lokal 192/512px untuk pemasangan PWA. Muat naik fail logo asal untuk menghasilkan ikon PWA setempat yang lebih stabil.
+**Perhatian:** Logo dan ikon PWA menggunakan URL PNG luaran kerana fail imej asal tidak tersedia secara lokal. Sesetengah peranti mungkin memerlukan ikon PNG lokal 192/512px untuk pemasangan PWA. Muat naik fail logo asal untuk menghasilkan ikon PWA setempat yang lebih stabil.
 
 Sambungan sebenar Google Sheet / Drive tidak dapat disahkan melalui ujian terus dalam persekitaran ini.
 
@@ -32,3 +32,6 @@ Kandungan templat baharu ditetapkan kepada 210 × 297 mm termasuk padding dan se
 Lencana menggunakan URL https://iili.io/npR3Wgf.md.png. Ikon memerlukan capaian Internet kerana fail asal tidak dapat dimuat turun secara lokal.
 
 **Ikon PWA:** Buat masa ini menggunakan URL lencana sekolah. Untuk pemasangan/offline konsisten, gantikan dengan PNG setempat 192px dan 512px apabila fail sumber tersedia.
+
+## Versi 27 November 2026
+Sambungan penyimpanan telah dikemas kini. Storan pelayar untuk rekod setempat menggunakan kunci baharu supaya rekod lama tidak bercampur dengan Google Sheet baharu.
